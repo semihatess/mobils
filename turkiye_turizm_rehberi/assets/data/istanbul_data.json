@@ -1,0 +1,804 @@
+{
+    "places": [
+        {
+            "id": "ayasofya",
+            "name": "Ayasofya Camii",
+            "name_en": "Hagia Sophia Grand Mosque",
+            "category": "Tarihi Yerler",
+            "category_en": "Historical Places",
+            "description": "532-537 yılları arasında Bizans İmparatoru I. Justinianus tarafından inşa ettirilen Ayasofya, dünya mimarlık tarihinin günümüze kadar ayakta kalmış en önemli anıtları arasında yer alır. 916 yıl kilise, 1453 Fatih Sultan Mehmet'in İstanbul'u fethinden sonra 481 yıl cami, 1935 yılında müzeye dönüştürülen yapı, 2020 yılında tekrar cami statüsüne kavuşmuştur. Devasa kubbesi, eşsiz mozaikleri ve tarihi atmosferiyle büyüleyicidir.",
+            "description_en": "Built by Byzantine Emperor Justinian I between 532-537, Hagia Sophia is one of the most important monuments in world architectural history that has survived to the present day. Served as a church for 916 years, and a mosque for 481 years after the conquest of Istanbul by Fatih Sultan Mehmet in 1453. It was converted into a museum in 1935 and regained mosque status in 2020. It is fascinating with its huge dome, unique mosaics and historical atmosphere.",
+            "latitude": 41.0086,
+            "longitude": 28.9802,
+            "images": [
+                "ayasofya.jpg"
+            ],
+            "activities": [
+                "Tarihi mekanı gezme",
+                "Fotoğraf çekimi",
+                "Mimari inceleme"
+            ],
+            "activities_en": [
+                "Visiting historical site",
+                "Taking photos",
+                "Architectural review"
+            ],
+            "transportation": "🚊 T1 Tramvay - Sultanahmet durağı (yürüyerek 2 dk)",
+            "transportation_en": "🚊 T1 Tram - Sultanahmet station (2 min walk)"
+        },
+        {
+            "id": "topkapi",
+            "name": "Topkapı Sarayı",
+            "name_en": "Topkapi Palace",
+            "category": "Tarihi Yerler",
+            "category_en": "Historical Places",
+            "description": "Fatih Sultan Mehmet tarafından 1478 yılında yaptırılan Topkapı Sarayı, Osmanlı İmparatorluğu'nun 400 yıl boyunca idare merkezi ve padişahların evi olmuştur. 700.000 metrekarelik devasa bir alana yayılan saray; Harem dairesi, Kutsal Emanetler bölümü, Kaşıkçı Elması gibi paha biçilemez hazineleri ve muhteşem Boğaz manzaralı bahçeleriyle ziyaretçilerini tarihte bir yolculuğa çıkarır.",
+            "description_en": "Built by Fatih Sultan Mehmet in 1478, Topkapi Palace was the administrative center of the Ottoman Empire and the home of the sultans for 400 years. Spreading over a huge area of 700,000 square meters; the palace takes its visitors on a journey through history with its Harem section, Sacred Relics department, priceless treasures such as the Spoonmaker's Diamond and gardens with magnificent Bosphorus views.",
+            "latitude": 41.0115,
+            "longitude": 28.9833,
+            "images": [
+                "topkapi.jpg"
+            ],
+            "activities": [
+                "Müze gezisi",
+                "Harem dairelerini görme",
+                "Hazine dairelerini ziyaret"
+            ],
+            "activities_en": [
+                "Museum tour",
+                "Seeing Harem apartments",
+                "Visiting Treasury sections"
+            ],
+            "transportation": "🚊 T1 Tramvay - Gülhane durağı (yürüyerek 5 dk)",
+            "transportation_en": "🚊 T1 Tram - Gulhane station (5 min walk)"
+        },
+        {
+            "id": "sultanahmet_koftecisi",
+            "name": "Sultanahmet Köftecisi",
+            "name_en": "Sultanahmet Meatball House",
+            "category": "Tarihi Restoranlar",
+            "category_en": "Historical Restaurants",
+            "description": "1920 yılından beri Sultanahmet Meydanı'nda hizmet veren tarihi işletme, İstanbul'un lezzet duraklarının başında gelir. Katkı maddesi kullanılmadan hazırlanan meşhur ızgara köfteleri, özel yapım piyazı ve irmik helvasıyla bir İstanbul klasiğidir. Tarihi yarımada turunun vazgeçilmez lezzet molasıdır.",
+            "description_en": "Serving in Sultanahmet Square since 1920, this historical establishment is one of Istanbul's top culinary stops. It is an Istanbul classic with its famous grilled meatballs prepared without additives, special bean salad (piyaz) and semolina halva. It is an indispensable taste break of the historical peninsula tour.",
+            "latitude": 41.0075,
+            "longitude": 28.9759,
+            "images": [
+                "kofteci.jpg"
+            ],
+            "activities": [
+                "Meşhur köfte yeme",
+                "Piyaz tadımı",
+                "Tarihi atmosfer"
+            ],
+            "activities_en": [
+                "Eating famous meatballs",
+                "Tasting bean salad",
+                "Historical atmosphere"
+            ],
+            "transportation": "🚊 T1 Tramvay - Sultanahmet durağı",
+            "transportation_en": "🚊 T1 Tram - Sultanahmet station"
+        },
+        {
+            "id": "pandeli",
+            "name": "Pandeli Restaurant",
+            "name_en": "Pandeli Restaurant",
+            "category": "Tarihi Restoranlar",
+            "category_en": "Historical Restaurants",
+            "description": "Mısır Çarşısı'nın girişinde yer alan ve duvarlarını süsleyen turkuaz çinileriyle ünlü Pandeli, 1901 yılından beri hizmet vermektedir. Mustafa Kemal Atatürk, Kraliçe II. Elizabeth, Audrey Hepburn gibi dünyaca ünlü isimleri ağırlamış olan restoran, Hünkar Beğendi, Kâğıtta Levrek ve Vişneli Tirit gibi Türk mutfağının seçkin lezzetlerini sunar.",
+            "description_en": "Located at the entrance of the Spice Bazaar and famous for the turquoise tiles adorning its walls, Pandeli has been serving since 1901. Having hosted world-famous names such as Mustafa Kemal Ataturk, Queen Elizabeth II, and Audrey Hepburn, the restaurant offers distinguished tastes of Turkish cuisine such as Hunkar Begendi, Sea Bass in Paper and Cherry Tirit.",
+            "latitude": 41.0165,
+            "longitude": 28.9705,
+            "images": [
+                "pandeli.jpg"
+            ],
+            "activities": [
+                "Hünkar beğendi yeme",
+                "Tarihi dekor",
+                "Mısır çarşısı manzarası"
+            ],
+            "activities_en": [
+                "Eating Hunkar Begendi",
+                "Historical decor",
+                "Spice Bazaar view"
+            ],
+            "transportation": "🚊 T1 Tramvay - Eminönü durağı",
+            "transportation_en": "🚊 T1 Tram - Eminonu station"
+        },
+        {
+            "id": "haci_abdullah",
+            "name": "Hacı Abdullah Lokantası",
+            "name_en": "Haci Abdullah Restaurant",
+            "category": "Tarihi Restoranlar",
+            "category_en": "Historical Restaurants",
+            "description": "1888 yılında Sultan II. Abdülhamid'in resmi izniyle kurulan Hacı Abdullah, Osmanlı saray mutfağının yaşayan en önemli temsilcilerindendir. Ahilik teşkilatı geleneğiyle yönetilen lokantada tarifler ustadan çırağa aktarılır. Yüzlerce çeşit komposto, zeytinyağlılar ve kuzu tandır gibi geleneksel lezzetleri orijinal tarifleriyle tadabilirsiniz.",
+            "description_en": "Established in 1888 with the official permission of Sultan Abdulhamid II, Haci Abdullah is one of the most important living representatives of Ottoman palace cuisine. In the restaurant managed with the tradition of the Ahi organization, recipes are passed down from master to apprentice. You can taste hundreds of varieties of compote, olive oil dishes and traditional flavors such as lamb tandoori with original recipes.",
+            "latitude": 41.0335,
+            "longitude": 28.9805,
+            "images": [
+                "haciabdullah.jpg"
+            ],
+            "activities": [
+                "Osmanlı yemekleri",
+                "Komposto çeşitleri",
+                "Geleneksel servis"
+            ],
+            "activities_en": [
+                "Ottoman dishes",
+                "Compote varieties",
+                "Traditional service"
+            ],
+            "transportation": "🚇 M2 Metro - Taksim durağı",
+            "transportation_en": "🚇 M2 Metro - Taksim station"
+        },
+        {
+            "id": "karakoy_gulluoglu",
+            "name": "Karaköy Güllüoğlu",
+            "name_en": "Karakoy Gulluoglu",
+            "category": "Tarihi Restoranlar",
+            "category_en": "Historical Restaurants",
+            "description": "1800'lü yıllardan gelen baklavacılık geleneğini sürdüren Güllüoğlu ailesinin Karaköy'deki tek şubesi, 'Dünyanın En İyi Baklavacısı' olarak anılır. Gaziantep'ten getirilen özel fıstıklar ve tereyağı ile hazırlanan baklavaları, çıtırlığı ve lezzetiyle efsaneleşmiştir. Özellikle sıcak servis edilen fıstıklı baklavası ve yanında kaymak ile denemelisiniz.",
+            "description_en": "The only branch of the Gulluoglu family in Karakoy, continuing the baklava tradition from the 1800s, is known as the 'World's Best Baklava Maker'. Its baklavas, prepared with special pistachios and butter brought from Gaziantep, have become legendary with their crispness and taste. You should definitely try the pistachio baklava served hot with clotted cream.",
+            "latitude": 41.0228,
+            "longitude": 28.9765,
+            "images": [
+                "gulluoglu.jpg"
+            ],
+            "activities": [
+                "Fıstıklı baklava",
+                "Çay keyfi",
+                "Deniz manzarası"
+            ],
+            "activities_en": [
+                "Pistachio baklava",
+                "Tea time",
+                "Sea view"
+            ],
+            "transportation": "🚊 T1 Tramvay - Karaköy durağı",
+            "transportation_en": "🚊 T1 Tram - Karakoy station"
+        },
+        {
+            "id": "vefa_bozacisi",
+            "name": "Vefa Bozacısı",
+            "name_en": "Vefa Bozacisi",
+            "category": "Tarihi Restoranlar",
+            "category_en": "Historical Restaurants",
+            "description": "1876'dan beri değişmeyen lezzet. Özellikle kış aylarının vazgeçilmezi.",
+            "description_en": "Unchanged taste since 1876. Indispensable especially in winter months.",
+            "latitude": 41.0155,
+            "longitude": 28.9592,
+            "images": [
+                "vefa.jpg"
+            ],
+            "activities": [
+                "Boza içme",
+                "Tarihi dükkan",
+                "Leblebi ile servis"
+            ],
+            "activities_en": [
+                "Drinking Boza",
+                "Historical shop",
+                "Service with roasted chickpeas"
+            ],
+            "transportation": "🚌 Otobüs - Vefa durağı",
+            "transportation_en": "🚌 Bus - Vefa stop"
+        },
+        {
+            "id": "cicek_pasaji",
+            "name": "Çiçek Pasajı",
+            "name_en": "Flower Passage",
+            "category": "Tarihi Restoranlar",
+            "category_en": "Historical Restaurants",
+            "description": "Beyoğlu'nun en süslü binası içinde meyhaneler ve restoranlar.",
+            "description_en": "Taverns and restaurants inside Beyoglu's most ornate building.",
+            "latitude": 41.0340,
+            "longitude": 28.9774,
+            "images": [
+                "cicekpasaji.jpg"
+            ],
+            "activities": [
+                "Rakı balık",
+                "Meze çeşitleri",
+                "Tarihi mimari"
+            ],
+            "activities_en": [
+                "Raki and fish",
+                "Meze varieties",
+                "Historical architecture"
+            ],
+            "transportation": "🚊 T2 Tramvay - Galatasaray durağı",
+            "transportation_en": "🚊 T2 Tram - Galatasaray stop"
+        },
+        {
+            "id": "sultanahmet",
+            "name": "Sultanahmet Camii",
+            "category": "Tarihi Yerler",
+            "description": "Mavi Camii olarak da bilinen Sultanahmet Camii, İstanbul'un simgelerinden biridir. 6 minaresiyle dikkat çeker.",
+            "latitude": 41.0054,
+            "longitude": 28.9768,
+            "images": [
+                "sultanahmet.jpg"
+            ],
+            "activities": [
+                "İbadet",
+                "Fotoğraf çekimi",
+                "Çevre gezintisi"
+            ]
+        },
+        {
+            "id": "galata_kulesi",
+            "name": "Galata Kulesi",
+            "category": "Tarihi Yerler",
+            "description": "1348'de inşa edilen Galata Kulesi, İstanbul'un panoramik manzarasını sunuyor. 67 metre yüksekliğinde.",
+            "latitude": 41.0256,
+            "longitude": 28.9744,
+            "images": [
+                "galata.jpg"
+            ],
+            "activities": [
+                "Manzara seyretme",
+                "Restoranda yemek",
+                "Fotoğraf çekimi"
+            ]
+        },
+        {
+            "id": "yerebatan",
+            "name": "Yerebatan Sarnıcı",
+            "category": "Tarihi Yerler",
+            "description": "Bizans döneminden kalma devasa yeraltı su deposu. Medusa başları ile ünlü.",
+            "latitude": 41.0084,
+            "longitude": 28.9778,
+            "images": [
+                "yerebatan.jpg"
+            ],
+            "activities": [
+                "Yeraltı gezisi",
+                "Medusa başlarını görme",
+                "Fotoğraf çekimi"
+            ]
+        },
+        {
+            "id": "dolmabahce",
+            "name": "Dolmabahçe Sarayı",
+            "category": "Tarihi Yerler",
+            "description": "Osmanlı İmparatorluğu'nun son dönem sarayı. Görkem ve ihtişam dolu mimari yapı.",
+            "latitude": 41.0391,
+            "longitude": 29.0000,
+            "images": [
+                "dolmabahce.jpg"
+            ],
+            "activities": [
+                "Saray gezisi",
+                "Bahçe turu",
+                "Fotoğraf"
+            ]
+        },
+        {
+            "id": "suleymaniye",
+            "name": "Süleymaniye Camii",
+            "category": "Tarihi Yerler",
+            "description": "Mimar Sinan'ın şaheseri. 1557'de tamamlanan camii, Osmanlı mimarisinin zirvesi.",
+            "latitude": 41.0166,
+            "longitude": 28.9644,
+            "images": [
+                "suleymaniye.jpg"
+            ],
+            "activities": [
+                "İbadet",
+                "Tarihi mezarlık ziyareti",
+                "Boğaz manzarası"
+            ]
+        },
+        {
+            "id": "rumeli_hisari",
+            "name": "Rumeli Hisarı",
+            "category": "Tarihi Yerler",
+            "description": "Fatih Sultan Mehmet tarafından 1452'de inşa edilmiş kale. Boğaz manzarası eşsiz.",
+            "latitude": 41.0839,
+            "longitude": 29.0568,
+            "images": [
+                "rumeli.png"
+            ],
+            "activities": [
+                "Kale gezisi",
+                "Boğaz manzarası",
+                "Piknik"
+            ]
+        },
+        {
+            "id": "ciragan",
+            "name": "Çırağan Sarayı",
+            "category": "Tarihi Yerler",
+            "description": "Boğaz kıyısında görkemli Osmanlı sarayı. Şimdi lüks otel.",
+            "latitude": 41.0394,
+            "longitude": 29.0156,
+            "images": [
+                "ciragan.png"
+            ],
+            "activities": [
+                "Dış mimariye bakma",
+                "Sahil yürüyüşü",
+                "Fotoğraf"
+            ]
+        },
+        {
+            "id": "beylerbeyi",
+            "name": "Beylerbeyi Sarayı",
+            "category": "Tarihi Yerler",
+            "description": "Boğazın Asya yakasında yaz sarayı. Harika bahçesi ve iç dekorasyonu var.",
+            "latitude": 41.0414,
+            "longitude": 29.0407,
+            "images": [
+                "beylerbeyi.png"
+            ],
+            "activities": [
+                "Saray gezisi",
+                "Bahçe gezintisi",
+                "Boğaz manzarası"
+            ]
+        },
+        {
+            "id": "kariye",
+            "name": "Kariye Müzesi",
+            "category": "Tarihi Yerler",
+            "description": "Bizans mozaikleri ve fresklerinin en güzel örneklerini barındırır.",
+            "latitude": 41.0312,
+            "longitude": 28.9387,
+            "images": [
+                "kariye.png"
+            ],
+            "activities": [
+                "Mozaik inceleme",
+                "Fresk görme",
+                "Tarihi keşif"
+            ]
+        },
+        {
+            "id": "arkeoloji_muzesi",
+            "name": "İstanbul Arkeoloji Müzeleri",
+            "category": "Tarihi Yerler",
+            "description": "Dünya'nın en zengin arkeoloji müzelerinden. 1 milyondan fazla eser.",
+            "latitude": 41.0117,
+            "longitude": 28.9810,
+            "images": [
+                "arkeoloji.png"
+            ],
+            "activities": [
+                "Müze gezisi",
+                "Antik eserler",
+                "Eğitim"
+            ]
+        },
+        {
+            "id": "yildiz_sarayi",
+            "name": "Yıldız Sarayı",
+            "category": "Tarihi Yerler",
+            "description": "Sultan 2. Abdülhamit'in yaşadığı saray kompleksi. Geniş park alanı.",
+            "latitude": 41.0489,
+            "longitude": 29.0145,
+            "images": [
+                "yildizparki.jpg"
+            ],
+            "activities": [
+                "Saray gezisi",
+                "Park yürüyüşü",
+                "Çay bahçesi"
+            ]
+        },
+        {
+            "id": "eyup_sultan",
+            "name": "Eyüp Sultan Camii",
+            "category": "Tarihi Yerler",
+            "description": "Hz. Muhammed'in sancaktarı Ebu Eyyub el-Ensari'nin türbesi yanındaki tarihi camii.",
+            "latitude": 41.0471,
+            "longitude": 28.9346,
+            "images": [
+                "eyup.png"
+            ],
+            "activities": [
+                "Ziyaret",
+                "İbadet",
+                "Pierre Loti'ye çıkış"
+            ]
+        },
+        {
+            "id": "fatih_camii",
+            "name": "Fatih Camii",
+            "category": "Tarihi Yerler",
+            "description": "Fatih Sultan Mehmet tarafından yaptırılmış külliye. İstanbul'un manevi merkezi.",
+            "latitude": 41.0198,
+            "longitude": 28.9517,
+            "images": [
+                "fatih.png"
+            ],
+            "activities": [
+                "İbadet",
+                "Çarşamba pazarı",
+                "Tarihi gezinti"
+            ]
+        },
+        {
+            "id": "yeni_camii",
+            "name": "Yeni Camii",
+            "category": "Tarihi Yerler",
+            "description": "Eminönü'ndeki görkemli camii. Mısır Çarşısı yanında konumlanmış.",
+            "latitude": 41.0173,
+            "longitude": 28.9705,
+            "images": [
+                "yeni.png"
+            ],
+            "activities": [
+                "İbadet",
+                "Güvercin besleme",
+                "Çarşı gezisi"
+            ]
+        },
+        {
+            "id": "kapalicarsi",
+            "name": "Kapalıçarşı",
+            "category": "Alışveriş",
+            "description": "Dünyanın en eski ve en büyük kapalı çarşılarından biri. 4000'den fazla dükkan.",
+            "latitude": 41.0108,
+            "longitude": 28.9680,
+            "images": [
+                "kapalicarsi.jpg"
+            ],
+            "activities": [
+                "Alışveriş",
+                "Antika gezisi",
+                "Çay içme"
+            ]
+        },
+        {
+            "id": "misir_carsisi",
+            "name": "Mısır Çarşısı",
+            "category": "Alışveriş",
+            "description": "Baharat Çarşısı olarak da bilinir. Geleneksel Türk baharatları ve şekerleme.",
+            "latitude": 41.0166,
+            "longitude": 28.9702,
+            "images": [
+                "misircarsisi.jpg"
+            ],
+            "activities": [
+                "Baharat alışverişi",
+                "Lokum tatma",
+                "Fotoğraf"
+            ]
+        },
+        {
+            "id": "bogazici",
+            "name": "Boğaziçi Turu",
+            "category": "Doğal Güzellikler",
+            "description": "İstanbul Boğazı, iki kıtayı birleştiren eşsiz bir doğal güzelliktir. Gezi tekneleriyle boğaz turu unutulmaz.",
+            "latitude": 41.0392,
+            "longitude": 29.0096,
+            "images": [
+                "bogazici.png"
+            ],
+            "activities": [
+                "Tekne turu",
+                "Balık lokantalarında yemek",
+                "Sahil yürüyüşü"
+            ]
+        },
+        {
+            "id": "kiz_kulesi",
+            "name": "Kız Kulesi",
+            "category": "Doğal Güzellikler",
+            "description": "Boğazın ortasındaki tarihi kule. Efsaneleri ve manzarasıyla büyüleyici.",
+            "latitude": 41.0211,
+            "longitude": 29.0041,
+            "images": [
+                "kizkulesi.jpg"
+            ],
+            "activities": [
+                "Tekne ile ziyaret",
+                "Restoranda yemek",
+                "Manzara seyretme"
+            ]
+        },
+        {
+            "id": "buyuk_camlica",
+            "name": "Büyük Çamlıca Tepesi",
+            "category": "Doğal Güzellikler",
+            "description": "İstanbul'un en yüksek tepesi. 360 derece şehir manzarası.",
+            "latitude": 41.0236,
+            "longitude": 29.0666,
+            "images": [
+                "camlica.png"
+            ],
+            "activities": [
+                "Panoramik manzara",
+                "Piknik",
+                "Fotoğraf çekimi"
+            ]
+        },
+        {
+            "id": "gulhane_parki",
+            "name": "Gülhane Parkı",
+            "category": "Doğal Güzellikler",
+            "description": "Topkapı Sarayı'nın eski bahçesi. Lalelerle ünlü tarihi park.",
+            "latitude": 41.0132,
+            "longitude": 28.9817,
+            "images": [
+                "gulhane.jpg"
+            ],
+            "activities": [
+                "Piknik",
+                "Yürüyüş",
+                "Lale festivali"
+            ]
+        },
+        {
+            "id": "emirgan_korusu",
+            "name": "Emirgan Korusu",
+            "category": "Doğal Güzellikler",
+            "description": "Lale festivaliyle ünlü Boğaz kenarı park. Köşkler ve yeşil alanlar.",
+            "latitude": 41.1089,
+            "longitude": 29.0552,
+            "images": [
+                "emirgan.jpg"
+            ],
+            "activities": [
+                "Lale seyretme",
+                "Piknik",
+                "Köşk gezisi"
+            ]
+        },
+        {
+            "id": "Belgrade_ormani",
+            "name": "Belgrad Ormanı",
+            "category": "Doğal Güzellikler",
+            "description": "İstanbul'un akciğeri. Geniş orman alanı, yürüyüş ve bisiklet parkurları.",
+            "latitude": 41.1731,
+            "longitude": 28.9689,
+            "images": [
+                "belgrad.png"
+            ],
+            "activities": [
+                "Yürüyüş",
+                "Bisiklet",
+                "Piknik"
+            ]
+        },
+        {
+            "id": "taksim",
+            "name": "Taksim Meydanı",
+            "category": "Aktiviteler",
+            "description": "İstanbul'un kalbi sayılan meydan. Cumhuriyet Anıtı ve İstiklal Caddesi buradadır.",
+            "latitude": 41.0370,
+            "longitude": 28.9857,
+            "images": [
+                "taksim.png"
+            ],
+            "activities": [
+                "Alışveriş",
+                "İstiklal Caddesi yürüyüşü",
+                "Kafelerde oturma"
+            ]
+        },
+        {
+            "id": "istiklal_caddesi",
+            "name": "İstiklal Caddesi",
+            "category": "Aktiviteler",
+            "description": "İstanbul'un en işlek caddesi. Nostalgik tramvay, butikler ve tarih.",
+            "latitude": 41.0338,
+            "longitude": 28.9776,
+            "images": [
+                "istiklal.png"
+            ],
+            "activities": [
+                "Alışveriş",
+                "Nostaljik tramvay",
+                "Kafe ve restoranlar"
+            ]
+        },
+        {
+            "id": "ortakoy",
+            "name": "Ortaköy",
+            "category": "Aktiviteler",
+            "description": "Boğaz kıyısında canlı semt. Kumpir, pazarı ve camisiyle ünlü.",
+            "latitude": 41.0554,
+            "longitude": 29.0284,
+            "images": [
+                "ortakoy.png"
+            ],
+            "activities": [
+                "Kumpir yeme",
+                "Pazar gezisi",
+                "Boğaz manzarası"
+            ]
+        },
+        {
+            "id": "kadikoy",
+            "name": "Kadıköy Çarşısı",
+            "category": "Aktiviteler",
+            "description": "Asya yakasının kalbi. Zengin yemek kültürü ve canlı sokak yaşamı.",
+            "latitude": 40.9902,
+            "longitude": 29.0248,
+            "images": [
+                "kadikoy.png"
+            ],
+            "activities": [
+                "Alışveriş",
+                "Sokak lezzetleri",
+                "Moda gezisi"
+            ]
+        },
+        {
+            "id": "eminonu",
+            "name": "Eminönü - Balık Ekmek",
+            "category": "Yöresel Lezzetler",
+            "description": "İstanbul'un en bilindik lezzeti. Taze balık ile hazırlanan ekmek arası lezzet.",
+            "latitude": 41.0180,
+            "longitude": 28.9730,
+            "images": [
+                "balikekmek.png"
+            ],
+            "activities": [
+                "Balık ekmek yeme",
+                "Sahil kenarında gezinti",
+                "Vapur keyfi"
+            ]
+        },
+        {
+            "id": "hafiz_mustafa",
+            "name": "Hafız Mustafa",
+            "category": "Yöresel Lezzetler",
+            "description": "1864'ten beri İstanbul'un en ünlü tatlıcısı. Geleneksel Türk tatlıları.",
+            "latitude": 41.0122,
+            "longitude": 28.9703,
+            "images": [
+                "hafiz.png"
+            ],
+            "activities": [
+                "Baklava yeme",
+                "Lokum alma",
+                "Çay içme"
+            ]
+        },
+        {
+            "id": "pierre_loti",
+            "name": "Pierre Loti Tepesi",
+            "category": "Doğal Güzellikler",
+            "description": "Eyüp'te Haliç manzaralı tarihi çay bahçesi. Teleferikle çıkış.",
+            "latitude": 41.0520,
+            "longitude": 28.9392,
+            "images": [
+                "pierreloti.png"
+            ],
+            "activities": [
+                "Çay içme",
+                "Manzara",
+                "Teleferik"
+            ]
+        },
+        {
+            "id": "miniaturk",
+            "name": "Miniatürk",
+            "category": "Aktiviteler",
+            "description": "Türkiye ve İslam dünyasının önemli eserlerinin minyatürlerinin bulunduğu park.",
+            "latitude": 41.0613,
+            "longitude": 28.9479,
+            "images": [
+                "miniaturk.png"
+            ],
+            "activities": [
+                "Minyatür gezisi",
+                "Eğlence",
+                "Fotoğraf"
+            ]
+        },
+        {
+            "id": "istanbul_modern",
+            "name": "İstanbul Modern",
+            "category": "Tarihi Yerler",
+            "description": "Türkiye'nin ilk çağdaş sanat müzesi. Boğaz manzaralı modern bina.",
+            "latitude": 41.0281,
+            "longitude": 28.9856,
+            "images": [
+                "modern.png"
+            ],
+            "activities": [
+                "Sanat sergisi",
+                "Müze kafe",
+                "Boğaz manzarası"
+            ]
+        },
+        {
+            "id": "rahmi_m_koc",
+            "name": "Rahmi M. Koç Müzesi",
+            "category": "Tarihi Yerler",
+            "description": "Endüstri, ulaşım ve iletişim tarihi müzesi. İnteraktif deneyimler.",
+            "latitude": 41.0418,
+            "longitude": 28.9461,
+            "images": [
+                "modern.png"
+            ],
+            "activities": [
+                "Müze gezisi",
+                "Nostaljik araçlar",
+                "Denizaltı turu"
+            ]
+        },
+        {
+            "id": "pera_muzesi",
+            "name": "Pera Müzesi",
+            "category": "Tarihi Yerler",
+            "description": "Beyoğlu'nda sanat müzesi. Oryantalist resim koleksiyonu.",
+            "latitude": 41.0323,
+            "longitude": 28.9748,
+            "images": [
+                "modern.png"
+            ],
+            "activities": [
+                "Sanat izleme",
+                "Sergi gezisi",
+                "Müze kafe"
+            ]
+        },
+        {
+            "id": "fenerBalat",
+            "name": "Fener & Balat",
+            "category": "Tarihi Yerler",
+            "description": "Renkli evleri ve tarihi dokusuyla Instagram fenomeni semtler.",
+            "latitude": 41.0286,
+            "longitude": 28.9484,
+            "images": [
+                "istiklal.png"
+            ],
+            "activities": [
+                "Fotoğraf çekimi",
+                "Sokak gezisi",
+                "Kafe keyfi"
+            ]
+        },
+        {
+            "id": "anadolu_hisari",
+            "name": "Anadolu Hisarı",
+            "category": "Tarihi Yerler",
+            "description": "Boğazın Asya yakasındaki tarihi kale. Sakin ve otantik atmosfer.",
+            "latitude": 41.0838,
+            "longitude": 29.0684,
+            "images": [
+                "rumeli.png"
+            ],
+            "activities": [
+                "Kale gezisi",
+                "Balık restoranları",
+                "Sahil yürüyüşü"
+            ]
+        },
+        {
+            "id": "sehzade_camii",
+            "name": "Şehzade Camii",
+            "category": "Tarihi Yerler",
+            "description": "Mimar Sinan'ın ilk büyük eseri. Kanuni Sultan Süleyman'ın oğlu Şehzade Mehmet için.",
+            "latitude": 41.0157,
+            "longitude": 28.9562,
+            "images": [
+                "fatih.png"
+            ],
+            "activities": [
+                "İbadet",
+                "Mimari inceleme",
+                "Bahçe gezisi"
+            ]
+        },
+        {
+            "id": "valens_kemeri",
+            "name": "Valens (Bozdoğan) Kemeri",
+            "category": "Tarihi Yerler",
+            "description": "Roma döneminden kalma su kemeri. 368 yılında inşa edilmiş.",
+            "latitude": 41.0175,
+            "longitude": 28.9539,
+            "images": [
+                "rumeli.png"
+            ],
+            "activities": [
+                "Tarihi yapı görme",
+                "Fotoğraf",
+                "Gezinti"
+            ]
+        }
+    ]
+}

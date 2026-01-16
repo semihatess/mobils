@@ -1,0 +1,364 @@
+{
+  "cities": [
+    {
+      "id": "istanbul",
+      "name": "İstanbul",
+      "description": "Doğu ile Batı'nın buluştuğu İstanbul, tarihi ve modern yapısıyla dünyanın en özel şehirlerinden biridir.",
+      "image": "galata.jpg",
+      "latitude": 41.0082,
+      "longitude": 28.9784,
+      "places": [
+        {
+          "id": "ayasofya",
+          "name": "Ayasofya Camii",
+          "category": "Tarihi Yerler",
+          "description": "532 yılında inşa edilen Ayasofya, Bizans mimarisinin en önemli eserlerinden biridir. Müze döneminden sonra tekrar ibadete açılmıştır.",
+          "latitude": 41.0086,
+          "longitude": 28.9802,
+          "images": [
+            "ayasofya.jpg"
+          ],
+          "activities": [
+            "Tarihi mekanı gezme",
+            "Fotoğraf çekimi",
+            "Mimari inceleme"
+          ]
+        },
+        {
+          "id": "topkapi",
+          "name": "Topkapı Sarayı",
+          "category": "Tarihi Yerler",
+          "description": "Osmanlı İmparatorluğu'nun 400 yıl boyunca idare merkezi olan Topkapı Sarayı, zengin koleksiyonlarıyla ziyaretçilerini büyüler.",
+          "latitude": 41.0115,
+          "longitude": 28.9833,
+          "images": [
+            "topkapi.jpg"
+          ],
+          "activities": [
+            "Müze gezisi",
+            "Harem dairelerini görme",
+            "Hazine dairelerini ziyaret"
+          ]
+        },
+        {
+          "id": "bogazici",
+          "name": "Boğaziçi Turu",
+          "category": "Doğal Güzellikler",
+          "description": "İstanbul Boğazı, iki kıtayı birleştiren eşsiz bir doğal güzelliktir. Gezi tekneleriyle boğaz turu unutulmaz bir deneyimdir.",
+          "latitude": 41.0392,
+          "longitude": 29.0096,
+          "images": [
+            "bogazici.png"
+          ],
+          "activities": [
+            "Tekne turu",
+            "Balık lokantalarında yemek",
+            "Sahil yürüyüşü"
+          ]
+        },
+        {
+          "id": "sultanahmet",
+          "name": "Sultanahmet Meydanı",
+          "category": "Tarihi Yerler",
+          "description": "Sultanahmet Meydanı, tarihi yarımadanın kalbi. Birçok önemli tarihi yapıya ev sahipliği yapar.",
+          "latitude": 41.0054,
+          "longitude": 28.9768,
+          "images": [
+            "sultanahmet.jpg"
+          ],
+          "activities": [
+            "Tarihi mekan gezisi",
+            "Fotoğraf çekimi",
+            "Çevre kafelerde dinlenme"
+          ]
+        },
+        {
+          "id": "balik_ekmek",
+          "name": "Balık Ekmek",
+          "category": "Yöresel Lezzetler",
+          "description": "İstanbul'un en bilindik lezzeti. Eminönü ve Kadıköy'de taze balık ile hazırlanan ekmek arası lezzet deneyimi.",
+          "latitude": 41.0180,
+          "longitude": 28.9730,
+          "images": [
+            "balikekmek.png"
+          ],
+          "activities": [
+            "Balık ekmek yeme",
+            "Sahil kenarında gezinti",
+            "Açık hava deneyimi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "antalya",
+      "name": "Antalya",
+      "description": "Türkiye'nin turizm başkenti Antalya, muhteşem plajları, tarihi dokusu ve doğal güzellikleriyle her yıl milyonlarca turisti ağırlıyor.",
+      "image": "bogazici.png",
+      "latitude": 36.8969,
+      "longitude": 30.7133,
+      "places": [
+        {
+          "id": "kaleici",
+          "name": "Kaleiçi",
+          "category": "Tarihi Yerler",
+          "description": "Antalya'nın tarihi merkezi Kaleiçi, dar sokaklarda yürüyüş yapmak için harika bir yer. Restore edilmiş Osmanlı evleri ve butik otelleriyle ünlüdür.",
+          "latitude": 36.8853,
+          "longitude": 30.7056,
+          "images": [
+            "rumeli.png"
+          ],
+          "activities": [
+            "Tarihi sokakları gezme",
+            "Yerel kafelerde dinlenme",
+            "Marina gezisi"
+          ]
+        },
+        {
+          "id": "duden",
+          "name": "Düden Şelalesi",
+          "category": "Doğal Güzellikler",
+          "description": "Antalya'nın doğal harikalarından biri olan Düden Şelalesi, özellikle denize dökülen alt şelale manzarasıyla ünlüdür.",
+          "latitude": 36.8991,
+          "longitude": 30.7769,
+          "images": [
+            "camlica.png"
+          ],
+          "activities": [
+            "Doğa yürüyüşü",
+            "Fotoğraf çekimi",
+            "Piknik yapma"
+          ]
+        },
+        {
+          "id": "konyaalti",
+          "name": "Konyaaltı Plajı",
+          "category": "Doğal Güzellikler",
+          "description": "Antalya'nın en popüler plajlarından biri. Berrak suyu ve uzun sahil şeridiyle yüzme ve güneşlenme için idealdir.",
+          "latitude": 36.8657,
+          "longitude": 30.6237,
+          "images": [
+            "bogazici.png"
+          ],
+          "activities": [
+            "Yüzme",
+            "Güneşlenme",
+            "Su sporları"
+          ]
+        },
+        {
+          "id": "aquarium",
+          "name": "Antalya Akvaryum",
+          "category": "Aktiviteler",
+          "description": "Dünyanın en büyük tünel akvaryumlarından birine sahip olan Antalya Akvaryum, 40 farklı tematik akvaryum ile ziyaretçilerini karşılıyor.",
+          "latitude": 36.8597,
+          "longitude": 30.6180,
+          "images": [
+            "modern.png"
+          ],
+          "activities": [
+            "Akvaryum gezisi",
+            "Kar dünyası deneyimi",
+            "3D sinema"
+          ]
+        },
+        {
+          "id": "piyaz",
+          "name": "Antalya Piyazı",
+          "category": "Yöresel Lezzetler",
+          "description": "Antalya'ya özgü tahin soslu fasulye salatası. Şehrin en bilinen yöresel lezzetlerinden biridir.",
+          "latitude": 36.8853,
+          "longitude": 30.7033,
+          "images": [
+            "kofteci.jpg"
+          ],
+          "activities": [
+            "Yerel restoranları ziyaret",
+            "Geleneksel tatlar deneme",
+            "Gastronomi turu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "izmir",
+      "name": "İzmir",
+      "description": "Ege'nin incisi İzmir, modern yaşam tarzı, tarihi dokusu ve eşsiz kumsallarıyla Türkiye'nin en yaşanabilir şehirlerinden biri.",
+      "image": "bogazici.png",
+      "latitude": 38.4237,
+      "longitude": 27.1428,
+      "places": [
+        {
+          "id": "efes",
+          "name": "Efes Antik Kenti",
+          "category": "Tarihi Yerler",
+          "description": "Dünyanın en iyi korunmuş antik kentlerinden biri olan Efes, Roma dönemine ait muhteşem kalıntılarıyla tarihe ışık tutuyor.",
+          "latitude": 37.9397,
+          "longitude": 27.3409,
+          "images": [
+            "arkeoloji.png"
+          ],
+          "activities": [
+            "Antik kent gezisi",
+            "Celsus Kütüphanesi'ni görme",
+            "Tarihi tiyatroyu ziyaret"
+          ]
+        },
+        {
+          "id": "asansor",
+          "name": "Asansör",
+          "category": "Tarihi Yerler",
+          "description": "1907'de inşa edilen tarihi asansör, İzmir körfezinin panoramik manzarasını sunar.",
+          "latitude": 38.4154,
+          "longitude": 27.1289,
+          "images": [
+            "galata.jpg"
+          ],
+          "activities": [
+            "Manzara seyretme",
+            "Fotoğraf çekimi",
+            "Restoranda yemek"
+          ]
+        },
+        {
+          "id": "kordon",
+          "name": "Kordon",
+          "category": "Doğal Güzellikler",
+          "description": "İzmir'in en bilinen sahil şeridi. Yürüyüş, bisiklet ve deniz manzarası eşliğinde dinlenme için ideal.",
+          "latitude": 38.4315,
+          "longitude": 27.1466,
+          "images": [
+            "bogazici.png"
+          ],
+          "activities": [
+            "Sahil yürüyüşü",
+            "Bisiklet turu",
+            "Kafelerde dinlenme"
+          ]
+        },
+        {
+          "id": "teleferik",
+          "name": "Balçova Teleferik",
+          "category": "Aktiviteler",
+          "description": "İzmir körfezinin kuş bakışı manzarasını görmek için harika bir aktivite. Teleferikle dağ başına çıkış.",
+          "latitude": 38.3914,
+          "longitude": 27.0290,
+          "images": [
+            "camlica.png"
+          ],
+          "activities": [
+            "Teleferik turu",
+            "Panoramik manzara",
+            "Dağda yürüyüş"
+          ]
+        },
+        {
+          "id": "boyoz",
+          "name": "Boyoz",
+          "category": "Yöresel Lezzetler",
+          "description": "İzmir'in en ünlü kahvaltılık lezzeti. Tahinli veya sade olarak servis edilen hamur işi.",
+          "latitude": 38.4189,
+          "longitude": 27.1287,
+          "images": [
+            "balikekmek.png"
+          ],
+          "activities": [
+            "Kahvaltı yapma",
+            "Yerel esnaf ziyareti",
+            "İzmir çayı içme"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapadokya",
+      "name": "Kapadokya",
+      "description": "Doğanın ve insanın birlikte yarattığı eşsiz bir coğrafya. Peri bacaları, yeraltı şehirleri ve sıcak hava balonlarıyla dünya çapında ünlü.",
+      "image": "rumeli.png",
+      "latitude": 38.6431,
+      "longitude": 34.8286,
+      "places": [
+        {
+          "id": "goreme",
+          "name": "Göreme Açık Hava Müzesi",
+          "category": "Tarihi Yerler",
+          "description": "UNESCO Dünya Mirası listesinde yer alan Göreme, kayalara oyulmuş kiliseler ve freskleriyle büyüleyici bir müze.",
+          "latitude": 38.6434,
+          "longitude": 34.8280,
+          "images": [
+            "kariye.png"
+          ],
+          "activities": [
+            "Açık hava müzesi gezisi",
+            "Kaya kiliseleri ziyareti",
+            "Fresk inceleme"
+          ]
+        },
+        {
+          "id": "balon",
+          "name": "Sıcak Hava Balonu Turu",
+          "category": "Aktiviteler",
+          "description": "Kapadokya'nın en popüler aktivitesi. Gün doğumunda balonlarla gökyüzünde yapılan tur, unutulmaz bir deneyim sunar.",
+          "latitude": 38.6500,
+          "longitude": 34.8400,
+          "images": [
+            "camlica.png"
+          ],
+          "activities": [
+            "Balon turu",
+            "Gün doğumu izleme",
+            "Panoramik fotoğraf çekimi"
+          ]
+        },
+        {
+          "id": "yeralti",
+          "name": "Derinkuyu Yeraltı Şehri",
+          "category": "Tarihi Yerler",
+          "description": "8 kat derinliğe sahip olan Derinkuyu, dünyanın en büyük yeraltı şehirlerinden biri. Binlerce kişiyi barındırabilecek kapasitedeydi.",
+          "latitude": 38.3736,
+          "longitude": 34.7344,
+          "images": [
+            "yerebatan.jpg"
+          ],
+          "activities": [
+            "Yeraltı şehri keşfi",
+            "Tarihi mekanları gezme",
+            "Mağara tünellerinde yürüyüş"
+          ]
+        },
+        {
+          "id": "vadiler",
+          "name": "Kapadokya Vadileri",
+          "category": "Doğal Güzellikler",
+          "description": "Aşk Vadisi, Güvercinlik Vadisi, Kılıçlar Vadisi gibi doğal oluşumlar yürüyüş ve fotoğraf için harika yerler.",
+          "latitude": 38.6580,
+          "longitude": 34.8450,
+          "images": [
+            "belgrad.png"
+          ],
+          "activities": [
+            "Trekking",
+            "Doğa fotoğrafçılığı",
+            "Kaya formasyonları izleme"
+          ]
+        },
+        {
+          "id": "testi_kebap",
+          "name": "Testi Kebabı",
+          "category": "Yöresel Lezzetler",
+          "description": "Kapadokya'nın en bilinen yöresel yemeği. Toprak testide pişirilen et yemeği, servis sırasında test kırılarak sunulur.",
+          "latitude": 38.6420,
+          "longitude": 34.8290,
+          "images": [
+            "haciabdullah.jpg"
+          ],
+          "activities": [
+            "Geleneksel restoran deneyimi",
+            "Testi kırma gösterisi",
+            "Yerel şarap tadımı"
+          ]
+        }
+      ]
+    }
+  ]
+}
