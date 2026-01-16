@@ -1,5 +1,5 @@
 # Türkiye Turizm Rehberi 🇹🇷
-
+**youtube link:**https://youtu.be/xQxBzl4a4nA
 Bu mobil uygulama, Flutter ve Dart kullanılarak geliştirilmiş bir Türkiye turizm rehberi uygulamasıdır.
 
 ## 📱 Proje Amacı
